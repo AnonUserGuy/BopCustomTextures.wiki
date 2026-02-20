@@ -1,11 +1,10 @@
-# BopCustomTextures
 A BepInEx mod for Bits & Bops that allows custom mixtape files to include custom textures in their .bop archive. 
 
 The mod was created because I wanted to create a custom mixtape with custom textures, but I also wanted others to be able to create custom mixtapes with custom textures without having to create their own mods.
 
 Demo: https://youtu.be/pZQ74qy7PbY
 
-## Features
+# Features
 - Apply custom textures to any scene in a custom mixtape supplied from PNG and JPEG files.
 - Toggle between various sets of custom textures, or disable them entirely.
 - Apply JSON-defined modifications to any scene in a custom mixtape.
