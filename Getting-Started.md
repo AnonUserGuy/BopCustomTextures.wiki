@@ -12,7 +12,7 @@ root/
 ```
 `textures` will contain all custom texture files, while `scenes` will contain all JSON-defined scene mods. If a custom mixtape only features one of these, then the other's folder is not required.
 
-Within `textures`, start adding sub-folders for each separate game you wish to add custom textures to. The folder names must match the internal name of whatever game you wish to add custom textures to. In most cases, this is whatever the game is displayed as in the mixtape editor's *minigame* section without any punctuation or spaces, and "&"s replaced with "And". For example, a non-mixtape game like *Rock, Paper, Showdown!* will become ``RockPaperShowdown``, while a mixtape game like *Meet & Tweet (Sky)* will become ``MeetAndTweetSky``. There is one exception however: *B-Bot & The Fly Girls* is actually `Bbot` and `BbotSky` for it's main game and mixtape variant respectively.
+Within `textures`, start adding subfolders for each separate game you wish to add custom textures to. The folder names must match the internal name of whatever game you wish to add custom textures to. In most cases, this is whatever the game is displayed as in the mixtape editor's *minigame* section without any punctuation or spaces, and "&"s replaced with "And". For example, a non-mixtape game like *Rock, Paper, Showdown!* will become ``RockPaperShowdown``, while a mixtape game like *Meet & Tweet (Sky)* will become ``MeetAndTweetSky``. There is one exception however: *B-Bot & The Fly Girls* is actually `Bbot` and `BbotSky` for it's main game and mixtape variant respectively.
 
 If using such games, your folder structure should look as follows:
 ```
@@ -41,3 +41,8 @@ root/
         ├── MeetAndTweetSky.json
         └── RockPaperShowdown.json
 ```
+
+# Importing Custom Assets into Mixtape
+To add custom assets into a custom mixtape, simply select "Copy Customs from Folder" in the mixtape editor, and select your `root` folder within the folder select screen that appears. If formatted correctly, your custom assets should start appearing in game. 
+
+To share your mixtape with custom assets, but sure to "Save" it before exiting, that way the custom assets can be added to the mixtape!
