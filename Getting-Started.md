@@ -1,0 +1,43 @@
+# Installation
+- Install [BepInEx 5.x](https://docs.bepinex.dev/articles/user_guide/installation/index.html) in Bits & Bops.
+- Download `BopCustomTextures.dll` from the latest [release](https://github.com/AnonUserGuy/BopCustomTextures/releases/), and place it in ``<Bits & Bops Installation>/BepinEx/plugins/``.
+
+# Folder Structure
+In order to apply custom assets, you'll have to structure your files in a manner such that the plugin can properly parse them. A typical folder structure looks as follows:
+```
+root/
+└── resources/
+    ├── textures/
+    └── scenes/
+```
+`textures` will contain all custom texture files, while `scenes` will contain all JSON-defined scene mods. If a custom mixtape only features one of these, then the other's folder is not required.
+
+Within `textures`, start adding sub-folders for each separate game you wish to add custom textures to. The folder names must match the internal name of whatever game you wish to add custom textures to. In most cases, this is whatever the game is displayed as in the mixtape editor's *minigame* section without any punctuation or spaces, and "&"s replaced with "And". For example, a non-mixtape game like *Rock, Paper, Showdown!* will become ``RockPaperShowdown``, while a mixtape game like *Meet & Tweet (Sky)* will become ``MeetAndTweetSky``. There is one exception however: *B-Bot & The Fly Girls* is actually `Bbot` and `BbotSky` for it's main game and mixtape variant respectively.
+
+If using such games, your folder structure should look as follows:
+```
+root/
+└── resources/
+    ├── textures/
+    │   ├── Bbot/
+    │   ├── BbotSky/
+    │   ├── MeetAndTweetSky/
+    │   └── RockPaperShowdown/
+    └── scenes/
+```
+
+Said naming scheme is also used for scene mods. To add a scene mod file, name it the same as above, but with a `.json` extension.
+```
+root/
+└── resources/
+    ├── textures/
+    │   ├── Bbot/
+    │   ├── BbotSky/
+    │   ├── MeetAndTweetSky/
+    │   └── RockPaperShowdown/
+    └── scenes/
+        ├── Bbot.json
+        ├── BbotSky.json
+        ├── MeetAndTweetSky.json
+        └── RockPaperShowdown.json
+```
