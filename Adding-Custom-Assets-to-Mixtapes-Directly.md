@@ -5,7 +5,7 @@ If you're having issues with the "Copy Customs from Folder" feature, then you ca
 
 With a file archiver program available, now open any mixtape file as a file archive. You'll see the following contents:
 ```
-root/
+mixtape.bop
 ├── mixtape.json 
 ├── song.bin 
 └── preview.bin 
@@ -16,7 +16,7 @@ root/
 To add your custom assets to the mixtape, just copy your `resources` folder into the archive. With *7-Zip*, you can simply drag-and-drop the folder into the directory, although other archivers may require you to unpack the archive, add the folder, then repack it.
 
 ```
-root/
+mixtape.bop
 ├── resources/
 │   ├── textures/
 │   └── scenes/
@@ -29,7 +29,7 @@ root/
 
 The resulting mixtape will also need to include a ``BopCustomTextures.json`` file, which contains the version of BopCustomTextures this mixtape was made for. This file should be added automatically if you save a mixtape with custom assets, but if you would prefer to make it manually, make it at the root of the mixtape archive.
 ```
-root/
+mixtape.bop
 ├── resources/
 │   ├── textures/
 │   └── scenes/
