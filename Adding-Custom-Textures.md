@@ -22,7 +22,7 @@ root/
 
 There are currently two options for supplying custom textures: Separate Textures and Atlas Textures.
 
-# Separate Textures
+## Separate Textures
 Separate textures correspond to the individual sprites the game uses. If you give an image file the same name as a sprite's name and place it in the appropriate game folder, it will be used as a separate texture and replace the texture of a single sprite. 
  - If you're downloading textures from [the Spriters Resource](https://www.spriters-resource.com/pc_computer/bitsbops/), sprites are already given in this format.
  - If you can't find a desired sprite there, [UnityPy](https://pypi.org/project/UnityPy/1.5.1/) can be used to extract them manually.
@@ -47,7 +47,7 @@ root/
                 └── dancer_bop_3.png
 ```
 
-# Atlas Textures
+## Atlas Textures
 Atlas textures are a legacy means of storing custom textures. Instead of replacing individual sprites, they can replace entire sheets of sprites by the actual textures used in game. They are ***not*** recommended for use as they are slow to load, and susceptible to breaking across *Bits & Bops* updates. 
 
 If you directly extract an atlas texture from *Bits & Bops*'s game files, you'll receive it with a name prefixed with `sactx-N`, `N` being some number specifying which atlas texture it was for the given game. if you name an image file such that it begins with `sactx-N` and place it in the appropriate game folder, it will be used as an atlas texture and replace an entire sprite atlas's texture.
