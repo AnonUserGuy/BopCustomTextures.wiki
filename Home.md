@@ -4,7 +4,7 @@ The mod was created because I wanted to create a custom mixtape with custom text
 
 Demo: https://youtu.be/pZQ74qy7PbY
 
-# Features
+## Features
 - Apply custom textures to any scene in a custom mixtape supplied from PNG and JPEG files.
 - Toggle between various sets of custom textures, or disable them entirely.
 - Apply JSON-defined modifications to any scene in a custom mixtape.
