@@ -13,7 +13,13 @@
     <li>[[Optimizing for Size]]</li>
   </ol>
 </li>
-<li>[[Adding Scene Mods]]</li>
+<li>[[Adding Scene Mods]]
+  <ol type="a">
+    <li>[[Selecting GameObjects]]</li>
+    <li>[[Modifying Components]]</li>
+    <li>[[Using Runtime Unity Editor to Create Scene Mods]]</li>
+  </ol>
+</li>
 <li>[[Configs]]</li>
 <li>[[Game Compatibility]]
   <ol type="a">
