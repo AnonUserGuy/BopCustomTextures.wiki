@@ -22,39 +22,39 @@ The following components can currently be modified, with the following fields av
 <!-- I'm still discontent with whoever didn't include rowspan in markdown -->
 <table>
   <tr><th>Component</th> <th>Field</th> <th>Field Type</th> <th>Details</th></tr>
-  <tr><td rowspan="1"><code> !Active </code></td> 
+  <tr><td rowspan="1"><code>!Active</code></td> 
       <td>N/A</td> <td> bool </td> <td>See <a href="#the-active-component">The <code>!Active</code> Component</a>.</td></tr>
 
-  <tr><td rowspan="4"><code> !Transform </code></td> 
-      <td><code> LocalPosition </code></td>    <td> Vector3 </td> <td></td></tr>
-  <tr><td><code> LocalRotation </code></td>    <td> Quaternion </td> <td></td></tr>
-  <tr><td><code> LocalEulerAngles </code></td> <td> Vector3 or float </td> <td>If a float, will be treated as the z-coord of a Vector3.</td></tr>
-  <tr><td><code> LocalScale </code></td>       <td> Vector3 </td> <td></td></tr>
+  <tr><td rowspan="4"><code>!Transform</code></td> 
+      <td><code>LocalPosition</code></td>    <td> Vector3 </td> <td></td></tr>
+  <tr><td><code>LocalRotation</code></td>    <td> Quaternion </td> <td></td></tr>
+  <tr><td><code>LocalEulerAngles</code></td> <td> Vector3 or float </td> <td>If a float, will be treated as the z-coord of a Vector3.</td></tr>
+  <tr><td><code>LocalScale</code></td>       <td> Vector3 </td> <td></td></tr>
 
-  <tr><td rowspan="4"><code> !Camera </code></td> 
-      <td><code> Orthographic </code></td>     <td> bool </td> <td></td></tr>
-  <tr><td><code> OrthographicSize </code></td> <td> float </td> <td></td></tr>
-  <tr><td><code> Aspect </code></td>           <td> float </td> <td></td></tr>
-  <tr><td><code> BackgroundColor </code></td>  <td> Color </td> <td></td></tr>
+  <tr><td rowspan="4"><code>!Camera</code></td> 
+      <td><code>Orthographic</code></td>     <td> bool </td> <td></td></tr>
+  <tr><td><code>OrthographicSize</code></td> <td> float </td> <td></td></tr>
+  <tr><td><code>Aspect</code></td>           <td> float </td> <td></td></tr>
+  <tr><td><code>BackgroundColor</code></td>  <td> Color </td> <td></td></tr>
   
-  <tr><td rowspan="6"><code> !SpriteRenderer </code></td> 
-      <td><code> Material </code></td> <td> Material </td> <td>See <a href="#the-material-type">The Material Type</a>.</td></tr>
-  <tr><td><code> Shader </code></td>   <td> Shader </td> <td>See <a href="#the-shader-type">The Shader Type</a>.</td></tr>
-  <tr><td><code> Color </code></td>    <td> Color </td> <td></td></tr>
-  <tr><td><code> Size </code></td>     <td> Vector2 </td> <td></td></tr>
-  <tr><td><code> FlipX </code></td>    <td> bool </td> <td></td></tr>
-  <tr><td><code> FlipY </code></td>    <td> bool </td> <td></td></tr>
+  <tr><td rowspan="6"><code>!SpriteRenderer</code></td> 
+      <td><code>Material</code></td> <td> Material </td> <td>See <a href="#the-material-type">The Material Type</a>.</td></tr>
+  <tr><td><code>Shader</code></td>   <td> Shader </td> <td>See <a href="#the-shader-type">The Shader Type</a>.</td></tr>
+  <tr><td><code>Color</code></td>    <td> Color </td> <td></td></tr>
+  <tr><td><code>Size</code></td>     <td> Vector2 </td> <td></td></tr>
+  <tr><td><code>FlipX</code></td>    <td> bool </td> <td></td></tr>
+  <tr><td><code>FlipY</code></td>    <td> bool </td> <td></td></tr>
   
-  <tr><td rowspan="2"><code> !Image </code></td> 
-      <td><code> Material </code></td> <td> Material </td> <td>See <a href="#the-material-type">The Material Type</a>.</td></tr>
-  <tr><td><code> Shader </code></td>   <td> Shader </td> <td>See <a href="#the-shader-type">The Shader Type</a>.</td></tr>
+  <tr><td rowspan="2"><code>!Image</code></td> 
+      <td><code>Material</code></td> <td> Material </td> <td>See <a href="#the-material-type">The Material Type</a>.</td></tr>
+  <tr><td><code>Shader</code></td>   <td> Shader </td> <td>See <a href="#the-shader-type">The Shader Type</a>.</td></tr>
 
-  <tr><td rowspan="2"><code> !ParallaxObjectScript </code></td> 
-      <td><code> ParallaxScale </code></td> <td> float </td> <td></td></tr>
-  <tr><td><code> LoopDistance </code></td>  <td> float </td> <td></td></tr>
+  <tr><td rowspan="2"><code>!ParallaxObjectScript</code></td> 
+      <td><code>ParallaxScale</code></td> <td> float </td> <td></td></tr>
+  <tr><td><code>LoopDistance</code></td>  <td> float </td> <td></td></tr>
 
-  <tr><td rowspan="1"><code> !CustomSpriteSwapper </code></td> 
-      <td><code> Variants </code></td> <td> string or list of strings </td> <td>See [[Applying Texture Variants with Scene Mods]].</td></tr>
+  <tr><td rowspan="1"><code>!CustomSpriteSwapper</code></td> 
+      <td><code>Variants</code></td> <td> string or list of strings </td> <td>See [[Applying Texture Variants with Scene Mods]].</td></tr>
 </table>
 
 ### Structs
