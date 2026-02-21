@@ -9,7 +9,7 @@ root/
         └── RockPaperShowdown/
 ```
 
-Within these game specific subfolders is where you will add custom textures. You may also add additional subfolders within game folders for organizational purposes. **(just don't prefix them with "_"! This has special syntactic purposes covered [[here|dead link]].)**
+Within these game specific subfolders is where you will add custom textures. You may also add additional subfolders within game folders for organizational purposes. **(just don't prefix them with "_"! This has special syntactic purposes covered [[here|Adding Texture Variants]].)**
 ```
 root/
 └── resources/
