@@ -1,0 +1,5 @@
+The game *Rock, Paper, Showdown! (Jungle)* is odd, as it actually uses the **same exact textures** as the base game for the hands, just with a silhouette filter applied to them. This breaks the way the plugin parses textures as belonging to certain games, and causes *Rock, Paper, Showdown! (Jungle)* to draw its textures from the `RockPaperShowdown` folder. 
+
+If this is acceptable (you're already using the same textures between those two folders), then you can just put any textures intended for both of them in `RockPaperShowdown`.
+
+If, however, you need to use different textures between the two games, then this is possible! It just requires a little more work. A setup for such is available [[here|https://github.com/AnonUserGuy/BopCustomTextures/raw/refs/heads/master/example/rockPaperShowdown%20base%20and%20jungle%20with%20different%20textures.bop]], which utilizes scene mods and texture variants to make the games use different sets of textures. 
