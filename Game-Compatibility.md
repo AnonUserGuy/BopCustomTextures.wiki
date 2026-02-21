@@ -5,14 +5,17 @@ The following games have been tested with no known incompatibilities with the mo
  - Rock, Paper, Showdown! (Jungle)
    - However, requires some [[major workarounds|Rock, Paper, Showdown! (Jungle)]].
  - Pantry Parade
- - B-Bot & the Fly Girls
  - Flow Worms
  - Pop-Up Kitchen
  - Hammer Time
  - Molecano
- - President Bird
  - Snakedown (Fire)
  - Octeaparty (Fire)
+
+## Partially Tested
+The following games are known to at least partially work, although more rigorous testing is probably ideal:
+ - B-Bot & the Fly Girls
+ - President Bird
 
 ## Untested
 The following games have not been tested, and may be more prone to issues:
