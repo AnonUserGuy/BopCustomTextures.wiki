@@ -1,4 +1,4 @@
-A BepInEx mod for Bits & Bops that allows custom mixtape files to include custom textures in their .bop archive. 
+Bop Custom Textures is a BepInEx mod for *Bits & Bops* that allows custom mixtapes to include custom textures in their .bop/.riq archives. 
 
 The mod was created because I wanted to create a custom mixtape with custom textures, but I also wanted others to be able to create custom mixtapes with custom textures without having to create their own mods.
 
