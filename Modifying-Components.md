@@ -73,14 +73,46 @@ For fields with primitive types like Boolean and Float, you make the field's val
 
 ## The `!Active` Component
 `!Active` isn't actually a component of a GameObject, it just specifies whether the GameObject itself should be active or inactive. `true` will make the GameObject active, and `false` will make the GameObject inactive.
+``` js
+{ // file : resources/scene/PantryParade.json
+  "Background": {
+    "Ant*": {
+      // makes all the ants visible, even the front 2
+      "!Active": true 
+    }
+  }
+}
+```
+
 
 ## The Shader Type
 The shader type is special. You can specify the name of any shader in *Bits & Bops*, and it will be applied to whatever renderable component. Useful values include:
  - `"Sprites/Default"` — The default shader used by sprites.
  - `"GUI/Text Shader"` — Renders without color, only alpha. Useful for cheap silhouettes.
 
+``` js
+{ // file : resources/scenes/RockPaperShowdownJungle.json
+  "Scene/Mask/*": {
+    "Pivot/Hand": {
+      "!SpriteRenderer": { 
+        // make the hand no longer a silhouette
+        "Shader": "Sprites/Default",
+        "Color": "#FFFFFF"
+      }
+    },
+    "Smear*": {
+      "!SpriteRenderer": { 
+        // ditto the hand's smear effect
+        "Shader": "Sprites/Default",
+        "Color": "#FFFFFF"
+      }
+    }
+  }
+}
+```
+
 ## The Material Type
-The material type is *very* special.  You can specify the name of any material in *Bits & Bops* to apply to the component, like a shader. Or, you can make the field an object in order to modify individual fields of the current material applied to the object.
+The material type is *very* special.  You can specify the name of any material in *Bits & Bops* to apply to the component, like a shader. Or, you can make the field an object in order to modify the individual fields of the current material applied to the object.
 
 Fields modifiable in a material include:
 | Field      | Field Type | Details |
