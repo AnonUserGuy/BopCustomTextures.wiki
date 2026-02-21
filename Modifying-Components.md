@@ -1,0 +1,93 @@
+Selecting GameObjects is good and all, but doing so doesn't actually achieve anything. In order to start making changes to the scene, you'll have to select the components of GameObjects and modify them.
+
+## Selecting Components
+Once a GameObject is selected, you can then select a component applied to it by creating a key prefixed with a `!`.
+```js
+{ // file : resources/scene/FlowWorms.json
+  "Background": {
+    "!Transform": {
+      "LocalPosition": {
+        "x": 0.0 // sets the background's x-coordinate position to 0.0
+        // other coordinate positions unmodified
+      }
+    }
+  }
+}
+```
+Each component has a set of fields that can be edited. In scripting these fields all begin with lowercase characters, but here they all start with uppercase character. In the example above, the `Transform` component on the `Background` object is selected, and its x-coordinate `LocalPosition` is set to 0.0.
+
+## Modifiable Components
+The following components can currently be modified, with the following fields available to modify.
+
+<!-- I'm still discontent with whoever didn't include rowspan in markdown -->
+<table>
+  <tr><th>Component</th> <th>Field</th> <th>Field Type</th> <th>Details</th></tr>
+  <tr><td rowspan="1"><code> !Active </code></td> 
+      <td>N/A</td> <td> bool </td> <td>See <a href="#the-active-component">The <code>!Active</code> Component</a>.</td></tr>
+
+  <tr><td rowspan="4"><code> !Transform </code></td> 
+      <td><code> LocalPosition </code></td>    <td> Vector3 </td> <td></td></tr>
+  <tr><td><code> LocalRotation </code></td>    <td> Quaternion </td> <td></td></tr>
+  <tr><td><code> LocalEulerAngles </code></td> <td> Vector3 or float </td> <td>If a float, will be treated as the z-coord of a Vector3.</td></tr>
+  <tr><td><code> LocalScale </code></td>       <td> Vector3 </td> <td></td></tr>
+
+  <tr><td rowspan="4"><code> !Camera </code></td> 
+      <td><code> Orthographic </code></td>     <td> bool </td> <td></td></tr>
+  <tr><td><code> OrthographicSize </code></td> <td> float </td> <td></td></tr>
+  <tr><td><code> Aspect </code></td>           <td> float </td> <td></td></tr>
+  <tr><td><code> BackgroundColor </code></td>  <td> Color </td> <td></td></tr>
+  
+  <tr><td rowspan="6"><code> !SpriteRenderer </code></td> 
+      <td><code> Material </code></td> <td> Material </td> <td>See <a href="#the-material-type">The Material Type</a>.</td></tr>
+  <tr><td><code> Shader </code></td>   <td> Shader </td> <td>See <a href="#the-shader-type">The Shader Type</a>.</td></tr>
+  <tr><td><code> Color </code></td>    <td> Color </td> <td></td></tr>
+  <tr><td><code> Size </code></td>     <td> Vector2 </td> <td></td></tr>
+  <tr><td><code> FlipX </code></td>    <td> bool </td> <td></td></tr>
+  <tr><td><code> FlipY </code></td>    <td> bool </td> <td></td></tr>
+  
+  <tr><td rowspan="2"><code> !Image </code></td> 
+      <td><code> Material </code></td> <td> Material </td> <td>See <a href="#the-material-type">The Material Type</a>.</td></tr>
+  <tr><td><code> Shader </code></td>   <td> Shader </td> <td>See <a href="#the-shader-type">The Shader Type</a>.</td></tr>
+
+  <tr><td rowspan="2"><code> !ParallaxObjectScript </code></td> 
+      <td><code> ParallaxScale </code></td> <td> float </td> <td></td></tr>
+  <tr><td><code> LoopDistance </code></td>  <td> float </td> <td></td></tr>
+
+  <tr><td rowspan="1"><code> !CustomSpriteSwapper </code></td> 
+      <td><code> Variants </code></td> <td> string or list of strings </td> <td>See [[Applying Texture Variants with Scene Mods]].</td></tr>
+</table>
+
+### Structs
+For fields with struct types like Vector3, Quaternion, and Color, you make the field's value a JSON object with fields for each member of the struct. 
+ - Vectors have members ``x``, ``y``, and ``z`` for Vector3.
+ - Quaternions have members ``x``, ``y``, ``z``, ``w``.
+ - Colors have members ``r``, ``g``, ``b``, ``a``. 
+   - Float members are treated as color channel values ranging from 0.0 ~ 1.0. 
+   - Int members are treated as color channel values ranging from 0 ~ 255.
+   - The color can also be specified as color code `"#RRGGBB"` or `"#RRGGBBAA"`.
+
+### Primatives
+For fields with primitive types like Boolean and Float, you make the field's value a JSON primitive.
+ - Bools are `true`/`false`.
+ - Floats are numbers with a decimal component, like `0.0`. Can also use ints.
+
+## The `!Active` Component
+`!Active` isn't actually a component of a GameObject, it just specifies whether the GameObject itself should be active or inactive. `true` will make the GameObject active, and `false` will make the GameObject inactive.
+
+## The Shader Type
+The shader type is special. You can specify the name of any shader in *Bits & Bops*, and it will be applied to whatever renderable component. Useful values include:
+ - `"Sprites/Default"` — The default shader used by sprites.
+ - `"GUI/Text Shader"` — Renders without color, only alpha. Useful for cheap silhouettes.
+
+## The Material Type
+The material type is *very* special.  You can specify the name of any material in *Bits & Bops* to apply to the component, like a shader. Or, you can make the field an object in order to modify individual fields of the current material applied to the object.
+
+Fields modifiable in a material include:
+| Field      | Field Type | Details |
+| ---------- | ---------- | ------- |
+| `Name`     | string     | Make the material the material named `Name`, then apply fields. |
+| `Material` | string     | Same as above. |
+| `Shader`   | Shader     |         |
+| `Color`    | Color      |         |
+
+Any extra fields not specified here will be treated as named values passed to the shader.
