@@ -1,0 +1,38 @@
+## Tested, Fully Compatible
+The following games have been tested with no known incompatibilities with the mod:
+ - Sweet Tooth
+ - Rock, Paper, Showdown! 
+ - Rock, Paper, Showdown! (Jungle)
+   - However, requires some [[major workarounds|Rock, Paper, Showdown! (Jungle)]].
+ - Pantry Parade
+ - B-Bot & the Fly Girls
+ - Flow Worms
+ - Pop-Up Kitchen
+ - Hammer Time
+ - Molecano
+ - President Bird
+ - Snakedown (Fire)
+ - Octeaparty (Fire)
+
+## Untested
+The following games have not been tested, and may be more prone to issues:
+ - Flipper Snapper
+ - Flipper Snapper (Jungle)
+ - Sweet Tooth (Jungle)
+ - Pantry Parade (Jungle)
+ - B-Bot & The Fly Girls (Sky)
+ - Flow Worms (Sky)
+ - Meet & Tweet
+ - Meet & Tweet (Sky)
+ - Steady Bears
+ - Steady Bears (Sky)
+ - Pop-Up Kitchen (Ocean)
+ - Firework Festival
+ - Firework Festival (Ocean)
+ - Hammer Time! (Ocean)
+ - Molecano (Ocean)
+ - President Bird (Fire)
+ - Snakedown
+ - Octeaparty
+ - Globe Trotters
+ - Globe Trotters (Fire)
