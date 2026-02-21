@@ -17,6 +17,8 @@
   <ol type="a">
     <li>[[Selecting GameObjects]]</li>
     <li>[[Modifying Components]]</li>
+    <li>[[Applying Scene Mods with Events]]</li>
+    <li>[[Applying Texture Variants with Scene Mods]]</li>
     <li>[[Using Runtime Unity Editor to Create Scene Mods]]</li>
   </ol>
 </li>
