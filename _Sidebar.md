@@ -1,10 +1,12 @@
 ### Contents
 1. [[Home]]
 2. [[Getting Started]]
+   - [[Adding Custom Assets to Mixtapes Directly]]
 3. [[Adding Custom Textures]]
    - [[Making Textures Larger than the Base Texture]]
    - [[Adding Texture Variants]]
    - [[Optimizing for Size]]
 4. [[Adding Scene Mods]]
-5. [[Game Compatibility]]
+5. [[Configs]]
+6. [[Game Compatibility]]
    - [[Rock, Paper, Showdown! (Jungle)]]
