@@ -13,7 +13,7 @@ root/
         ├── Bbot_variant1/ *
         └── Bbot_variant2/ *
 ```
-*\*variant folders*
+> \*variant folders
 ### Subfolders
 A subfolder refers to a folder within the game-specific folder. To denote that a subfolder is one for texture variants, put an underscore at the beginning of its name. This variant subfolder can exist anywhere within the game-specific folder, even within a subfolder that exists purely for organizational purposes.
 
@@ -29,7 +29,7 @@ root/
         ├── Bbot_variant1/ *
         └── Bbot_variant2/ *
 ```
-*\*variant folders*
+> \*variant folders
 
 ## Texture Variant Events
 To apply a texture variant, use any of the following events under the "Bop Custom Textures" category: 
