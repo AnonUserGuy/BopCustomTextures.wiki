@@ -19,7 +19,7 @@
     <li>[[Modifying Components]]</li>
     <li>[[Applying Scene Mods with Events]]</li>
     <li>[[Applying Texture Variants with Scene Mods]]</li>
-    <li>[[Using Runtime Unity Editor to Create Develop Mods]]</li>
+    <li>[[Using Runtime Unity Editor to Develop Scene Mods]]</li>
   </ol>
 </li>
 <li>[[Configs]]</li>
