@@ -12,6 +12,7 @@ The plugin has the following configs:
 <tr><th colspan="4">Editor</th></tr>
 <tr><td><code>SaveCustomFiles</code></td><td>Boolean</td><td><code>true</code></td><td>When opening a modded mixtape in the editor, maintain its custom asset files whenever the mixtape is saved.</td></tr>
 <tr><td><code>UpgradeOldMixtapes</code></td><td>Boolean</td><td><code>true</code></td><td>When opening a modded mixtape for an older version of the plugin in the editor, upgrade the mixtape version to the current one when saving.</td></tr>
+<tr><td><code>UploadAppendDescription</code></td><td>Boolean</td><td><code>true</code></td><td>When uploading a modded mixtape to the Steam Workshop, add a blurb to the end of the description with a link to download BopCustomTextures.</td></tr>
 <tr><td><code>LoadOutdatedPluginEditor</code></td><td>Boolean</td><td><code>true</code></td><td>When opening a modded mixtape in the editor made for a newer version of BopCustomTextures, attempt to load custom assets.</td></tr>
 <tr><th colspan="4">Editor.Display</th></tr>
 <tr><td><code>DisplayOptionsCopy</code></td><td>Display</td><td><code>Always</code></td><td>When to display "Copy Customs from File" and "Copy Customs from Folder" in editor.</td></tr>
