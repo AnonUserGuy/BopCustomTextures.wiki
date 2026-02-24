@@ -13,7 +13,7 @@ In order for Runtime Unity Editor to work properly, you'll have to make one smal
 ### Runtime Unity Editor
 After launching Bits & Bops for the first time with Runtime Unity Editor installed, a configuration file will be generated for it at `<Bits & Bops installation>/BepInEx/config/RuntimeUnityEditor.cfg`. 
 
-I would suggest locating the setting `Open/close runtime editor` and setting it to something besides `F12`, as otherwise you'll take a screenshot every time you try to open its GUI. 
+I would suggest locating the option `Open/close runtime editor` and setting it to something besides `F12`, as otherwise you'll take a screenshot every time you try to open its GUI. 
 
 ## Locating GameObjects
 With the plugin installed, navigate to *Bits & Bops*'s mixtape editor and open a mixtape featuring a minigame you'd like to modify. Then, play the mixtape and pause immediately. This will load the minigame, while also giving you some peace and quiet while you work.
