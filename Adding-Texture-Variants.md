@@ -46,7 +46,7 @@ Adding when a variant is already in the variant list will move said variant to t
 ### Remove Texture Variant
 Will remove from the list of variants a game uses. Useful for reversing the "Add Texture Variant" event.
 
-## Texture Variant Properties
+## Texture Variant Event Properties
 The Texture Variant events all have the following properties: 
  - `scene`
  - `variant`
