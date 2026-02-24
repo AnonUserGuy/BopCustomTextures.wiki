@@ -38,7 +38,7 @@ From here, locate the GameObject you want to modify. Let's say I wanted to modif
 
 But how do we know this is the right guy though? a simple way is to untick the "Active" button slightly lower down in the Object Browser, which will hide whatever game object it is. Notice how unticking it has made our worm disappear.
 
-<img width="1067" height="476" alt="the object Guys/Guys (6) set to inactive. the change can be seen in the mixtape preview, where the worm is now missing" src="https://github.com/user-attachments/assets/856df2ff-014f-4048-a092-555ef7d39be2" />
+<img width="1067" alt="the object Guys/Guys (6) is set to inactive. the change can be seen in the mixtape preview, where the worm is now missing" src="https://github.com/user-attachments/assets/856df2ff-014f-4048-a092-555ef7d39be2" />
 
 We now know the GameObject path to the player worm! Commit your findings to a scene mod definition like so:
 
@@ -61,7 +61,7 @@ Click on this component name. You should see a separate window pop up, the "Insp
 
 As of writing, the only fields we can modify with scene mods here are `LocalPosition`, `LocalRotation`, `LocalScale`, and `LocalEulerAngles`. Let's say we wanted to move him upwards 1 unit. This corresponds to taking his `LocalPosition`'s y-value and changing it from `-1.0` to `0.0`.
 
-<img width="1086" height="404" alt="Guys/Guy (6)'s LocalPosition y-value is set to 0.0, which can be seen has caused the worm to move up slightly" src="https://github.com/user-attachments/assets/e9ffba7e-34fe-4150-8383-5f7c814f7848" />
+<img width="1086" alt="Guys/Guy (6)'s LocalPosition y-value is set to 0.0, which can be seen has caused the worm to move up slightly" src="https://github.com/user-attachments/assets/e9ffba7e-34fe-4150-8383-5f7c814f7848" />
 
 Hooray! We've located a GameObject and identified what component we need to change to achieve what we want! Commit these changes to the JSON file like so:
 
