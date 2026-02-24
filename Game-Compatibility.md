@@ -8,6 +8,7 @@ The following games have been tested with no known incompatibilities with the mo
  - Flow Worms
  - Pop-Up Kitchen
  - Hammer Time
+ - Firework Festival
  - Molecano
  - Snakedown (Fire)
  - Octeaparty (Fire)
@@ -30,7 +31,6 @@ The following games have not been tested, and may be more prone to issues:
  - Steady Bears
  - Steady Bears (Sky)
  - Pop-Up Kitchen (Ocean)
- - Firework Festival
  - Firework Festival (Ocean)
  - Hammer Time! (Ocean)
  - Molecano (Ocean)
