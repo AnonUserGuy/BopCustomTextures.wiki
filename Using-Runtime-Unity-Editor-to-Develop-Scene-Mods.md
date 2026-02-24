@@ -8,7 +8,7 @@ Installing is pretty easy given its another BepInEx mod.
 
 ## Configuration
 ### BepInEx
-In order for Runtime Unity Editor to work properly, you'll have to make one small change to the default configs of BepInEx at `<Bits & Bops installation>/BepInEx/config/BepInEx.cfg`. Within here, locate the setting `HideManagerGameObject` and set it to `true`.
+In order for Runtime Unity Editor to work properly, you'll have to make one small change to the default configs of BepInEx at `<Bits & Bops installation>/BepInEx/config/BepInEx.cfg`. Within here, locate the option `HideManagerGameObject` and set it to `true`.
  
 ### Runtime Unity Editor
 After launching Bits & Bops for the first time with Runtime Unity Editor installed, a configuration file will be generated for it at `<Bits & Bops installation>/BepInEx/config/RuntimeUnityEditor.cfg`. 
