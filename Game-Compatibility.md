@@ -5,13 +5,18 @@ The following games have been tested with no known incompatibilities with the mo
  - Rock, Paper, Showdown! (Jungle)
    - However, requires some [[major workarounds|Rock, Paper, Showdown! (Jungle)]].
  - Pantry Parade
+ - Meet & Tweet
  - Flow Worms
  - Pop-Up Kitchen
- - Hammer Time
+ - Hammer Time!
+ - Hammer Time! (Ocean)
+   - There's a minor culling issue when changing `wood_left` and `wood_right`. However, it can be circumvented by making the textures at least 600px wide.
  - Firework Festival
  - Molecano
  - Snakedown (Fire)
+ - Octeaparty
  - Octeaparty (Fire)
+ - Globe Trotters
 
 ## Partially Tested
 The following games are known to at least partially work, although more rigorous testing is probably ideal:
@@ -26,16 +31,12 @@ The following games have not been tested, and may be more prone to issues:
  - Pantry Parade (Jungle)
  - B-Bot & The Fly Girls (Sky)
  - Flow Worms (Sky)
- - Meet & Tweet
  - Meet & Tweet (Sky)
  - Steady Bears
  - Steady Bears (Sky)
  - Pop-Up Kitchen (Ocean)
  - Firework Festival (Ocean)
- - Hammer Time! (Ocean)
  - Molecano (Ocean)
  - President Bird (Fire)
  - Snakedown
- - Octeaparty
- - Globe Trotters
  - Globe Trotters (Fire)
