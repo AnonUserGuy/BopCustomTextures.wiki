@@ -52,8 +52,11 @@ You can include as many nested GameObjects as you need for this. You can also us
 There are a handful of characters that denote a special operations rather than just being characters within the name of a GameObject. Those characters are as follows:
  - `!` — Component Selector
  - `~` — Deferred Selector
+ - `.` — Current Selector
+ - `..` — Parent Selector
  - `?` — Single Character Wildcard
  - `*` — Multi-Character Wildcard
+ - `**` — Recursive Wildcard
 
 
 ### `!` — Component Selector
@@ -63,6 +66,23 @@ if a key begins with `!`, that specifies that instead of a GameObject, you're ac
 If a key begins with `~`, that specifies that the given GameObject may not exist at the given position in the GameObject hierarchy immediately. This prevents the plugin from logging a "GameObject missing" warning message and, more important for [[Applying Scene Mods with Events]], performs the search for the GameObject at invocation rather than mixtape start.
 
 AFAIK, the only GameObjects that require this are the nails in *Hammer Time* and the marchers in *Globe Trotters*.
+
+### `.` — Current Selector
+When `.` is inserted as a search string, it will select whatever the current GameObject is. When included in a path, it doesn't do much of anything. For example, `Guys/Guy/.` is the same as `Guys/Guy`.
+
+Depending on how you want to annotate certain selections, it might be useful.
+```js
+{ // file : resources/scene/FlowWorms.json
+  "Guys": 
+  {
+    ".": { }, // selects "Guys" again
+    "Guy": ( }
+  }
+}
+```
+
+### `..` — Parent Selector
+When `..` is inserted as a search string, it will match the parent of the current GameObject. Note that it is hardcoded to prevent selecting anything above the current game.
 
 ### `?` — Single Character Wildcard
 The wildcard character `?` will match 1 of any character in the given position. Referring back the scene from before:
@@ -107,4 +127,39 @@ You can also make a name just `*` to select every child of a GameObject.
 }
 ```
 
-***(Note: Currently the typical wildcard pattern `**` is unsupported. Additionally, using `**` anywhere is NOT recommended as it will currently perform the same action as `*`, but might do something else in a future update.)***
+### `**` — Recursive Wildcard
+When  `**` is inserted at the end of a search string, it will match the current GameObject and descendants of that GameObject. When `**` is used somewhere in the middle of a search string, it'll check that any object matches what's past the `**`, starting the current GameObject and any GameObject descending from it.
+
+Take for example, the following basic scene:
+```
+FlowWormsMixtape (Scene)
+├── Background
+└── Guys
+    ├── Guy
+    │   └── Guy
+    ├── Guy (1)
+    │   └── Guy
+    └── Guy (2)
+        └── Guy
+```
+
+Say we wanted to select everything in `Guys`, plus `Guys` itself. We can use the following:
+```js
+{ // file : resources/scene/FlowWorms.json
+  "Guys/**": { }
+}
+```
+
+Say we wanted to select everything in `Guys`, but **not** `Guys` itself. We can use the following:
+```js
+{ // file : resources/scene/FlowWorms.json
+  "Guys/**/*": { }
+}
+```
+
+Say we wanted to select, in `Guys`, any GameObject anywhere named `Guy`. We can use the following:
+```js
+{ // file : resources/scene/FlowWorms.json
+  "Guys/**/Guy": { }
+}
+```
