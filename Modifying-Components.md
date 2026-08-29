@@ -16,6 +16,14 @@ Once a GameObject is selected, you can then select a component applied to it by 
 ```
 Each component has a set of fields that can be edited. In scripting these fields all begin with lowercase characters, but here they all start with uppercase character. In the example above, the `Transform` component on the `Background` object is selected, and its x-coordinate `LocalPosition` is set to 0.0.
 
+<!-- If you're reading this and wondering why component fields start with uppercase characters rather than lowercase characters, it is because, well... 
+
+Before BopCustomTextures was ever in development, I attempted to make a mixtape with custom textures (what would eventually become https://youtu.be/pZQ74qy7PbY) by editing the game's asset files directly using the program UABEAvalonia. UABEAvalonia exposes the component fields in their raw serialized form, which are always named m_[field name with first character capitalized]. After getting so far making a mixtape editing the game's asset files directly, an update would come out that changed the order of the games asset files, making my work up to that point useless... WHICH I DOWNLOADED RIGHT BEFORE I WAS SHOWING MY S/O WHAT ALL I HAD MADE FOR THE FIRST TIME. 
+
+Needless to say, I was majorly peeved. I vowed to make sure nobody else experienced the pain I went through, thus I made BopCustomTextures. BopCustomTextures was my first exposure to BepInEx modding, so when deciding on what to name the component fields, I just went with the only name I was familiar with for them. ...Minus the m_. 
+
+That is why component fields start with uppercase characters (plus the origin story of BopCustomTextures as a whole, haha). Honestly really wish I hadn't chosen this format, but fixing it would be a huge backwards-compatibility-related hassle. Thanks for reading. -->
+
 ## Modifiable Components
 The following components can currently be modified, with the following fields available to modify.
 
