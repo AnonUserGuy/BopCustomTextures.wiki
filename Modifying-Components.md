@@ -14,7 +14,7 @@ Once a GameObject is selected, you can then select a component applied to it by 
   }
 }
 ```
-Each component has a set of fields that can be edited. In scripting these fields all begin with lowercase characters, but here they all start with uppercase character. In the example above, the `Transform` component on the `Background` object is selected, and its x-coordinate `LocalPosition` is set to 0.0.
+Each component has a set of fields that can be edited. In scripting these fields all begin with lowercase characters, but here they all start with uppercase characters. In the example above, the `Transform` component on the `Background` object is selected, and its x-coordinate `LocalPosition` is set to 0.0.
 
 <!-- If you're reading this and wondering why component fields start with uppercase characters rather than lowercase characters, it is because, well... 
 
