@@ -49,6 +49,6 @@ root/
 ```
 
 ## Importing Custom Assets into Mixtape
-To add custom assets into a custom mixtape, simply press F5 to open the "Copy Customs from Folder" selector, and select your `root` folder within the folder select screen that appears. If formatted correctly, your custom assets should start appearing in game. 
+To add custom assets into a custom mixtape, simply press F4 to open the "Copy Customs from Folder" selector, and select your `root` folder within the folder select screen that appears. If formatted correctly, your custom assets should start appearing in game. 
 
 To share your mixtape with custom assets, be sure to "Save" it before exiting, that way the custom assets can be added to the mixtape file!
