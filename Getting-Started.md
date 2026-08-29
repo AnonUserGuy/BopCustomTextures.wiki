@@ -2,9 +2,11 @@
 - Install [BepInEx 5.x](https://docs.bepinex.dev/articles/user_guide/installation/index.html) in Bits & Bops.
 - Download `BopCustomTextures.dll` from the latest [release](https://github.com/AnonUserGuy/BopCustomTextures/releases/), and place it in ``<Bits & Bops Installation>/BepinEx/plugins/``.
 
-If installed correctly, you should now see the menu options "Copy Customs from File" and "Copy Customs from Folder" in the mixtape editor under the usual menu options. From here, you're now free to start making mixtapes with custom assets!
+<!-- If installed correctly, you should now see the menu options "Copy Customs from File" and "Copy Customs from Folder" in the mixtape editor under the usual menu options. From here, you're now free to start making mixtapes with custom assets!
 
-<img width="299" height="345" alt="bits and bops mixtape editor's menu featuring options added by the plugin" src="https://github.com/user-attachments/assets/a5122dcf-2943-4fc6-b639-424a3fd61015" />
+<img width="299" height="345" alt="bits and bops mixtape editor's menu featuring options added by the plugin" src="https://github.com/user-attachments/assets/a5122dcf-2943-4fc6-b639-424a3fd61015" /> -->
+
+If installed correctly, pressing F3 or F4 in the mixtape editor should now make an "open file/folder" dialogue box appear.
 
 ## Folder Structure
 In order to apply custom assets, you'll have to structure your files in a manner such that the plugin can properly parse them. A typical folder structure looks as follows:
@@ -47,6 +49,6 @@ root/
 ```
 
 ## Importing Custom Assets into Mixtape
-To add custom assets into a custom mixtape, simply select "Copy Customs from Folder" in the mixtape editor, and select your `root` folder within the folder select screen that appears. If formatted correctly, your custom assets should start appearing in game. 
+To add custom assets into a custom mixtape, simply press F5 to open the "Copy Customs from Folder" selector, and select your `root` folder within the folder select screen that appears. If formatted correctly, your custom assets should start appearing in game. 
 
 To share your mixtape with custom assets, be sure to "Save" it before exiting, that way the custom assets can be added to the mixtape file!
