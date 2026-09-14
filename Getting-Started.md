@@ -90,7 +90,10 @@ root/
 From here, follow [[Adding Scene Mods]] to add scene mods.
 
 ## Importing Custom Assets into Mixtape
-To add custom assets into a custom mixtape, select the "Bop Custom Textures" category in the mixtape editor, then select the "Editor Properties" event. This should bring up various buttons, including "Copy from folder". Press "Copy from folder", then select your `root` folder within the folder select screen that appears. If formatted correctly, your custom assets should start appearing in game. To reload custom assets without reselecting the same folder, press "Reload".
+To add custom assets into a custom mixtape, select the "Bop Custom Textures" category in the mixtape editor, then select the "Editor Properties" event. This should bring up various buttons, including "Copy from folder". 
+<img width="1007" height="437" alt="in mixtape editor, bop custom textures / editor properties / copy from folder" src="https://github.com/user-attachments/assets/f45da041-53d6-4136-8db8-148d08d5ea48" />
+
+Press "Copy from folder", then select your `root` folder within the folder select screen that appears. If formatted correctly, your custom assets should start appearing in game. To reload custom assets without reselecting the same folder, press "Reload".
 
 > [!TIP]
 > You can also quickly access "Copy from file" by pressing **F3**, "Copy from folder" by pressing **F4**, and "Reload" by pressing **F5**.
