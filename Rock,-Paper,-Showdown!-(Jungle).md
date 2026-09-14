@@ -2,4 +2,4 @@ The game *Rock, Paper, Showdown! (Jungle)* is odd, as it actually uses the **sam
 
 If this is acceptable (you're already using the same textures between those two folders), then you can just put any textures intended for both of them in `RockPaperShowdown`.
 
-If, however, you need to use different textures between the two games, then this is possible! It just requires a little more work. A setup for such is available [[here|https://github.com/AnonUserGuy/BopCustomTextures/raw/refs/heads/master/example/rockPaperShowdown%20base%20and%20jungle%20with%20different%20textures.bop]], which utilizes scene mods and texture variants to make the games use different sets of textures. 
+If, however, you need to use different textures between the two games, then this is possible! It just requires a little more work. A setup for such is available at [`example/rockPaperShowdown base and jungle with different textures`](https://github.com/AnonUserGuy/BopCustomTextures/tree/master/example/rockPaperShowdown%20base%20and%20jungle%20with%20different%20textures), which utilizes scene mods and texture variants to make the games use different sets of textures. 
