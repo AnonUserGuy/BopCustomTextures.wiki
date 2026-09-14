@@ -1,4 +1,4 @@
-Selecting GameObjects is good and all, but doing so doesn't actually achieve anything. In order to start making changes to the scene, you'll have to select the components of GameObjects and modify them.
+GameObject behavior is determined by the components attached to them. In order to start making changes to the scene, you'll have to select the components of GameObjects and modify them.
 
 ## Selecting Components
 Once a GameObject is selected, you can then select a component applied to it by creating a key prefixed with a `!`.
@@ -14,7 +14,10 @@ Once a GameObject is selected, you can then select a component applied to it by 
   }
 }
 ```
-Each component has a set of fields that can be edited. In scripting these fields all begin with lowercase characters, but here they all start with uppercase characters. In the example above, the `Transform` component on the `Background` object is selected, and its x-coordinate `LocalPosition` is set to 0.0.
+Each component has a set of fields that can be edited. In the example above, the `Transform` component on the `Background` object is selected, and its x-coordinate `LocalPosition` is set to 0.0.
+
+> [!WARNING]
+> In scripting, fields all begin with lowercase characters. In scene mod definitions however, they all start with uppercase characters.
 
 <!-- If you're reading this and wondering why component fields start with uppercase characters rather than lowercase characters, it is because, well... 
 
@@ -77,7 +80,7 @@ For fields with struct types like Vector3, Quaternion, and Color, you make the f
 ### Primatives
 For fields with primitive types like Boolean and Float, you make the field's value a JSON primitive.
  - Bools are `true`/`false`.
- - Floats are numbers with a decimal component, like `0.0`. Can also use ints.
+ - Floats are numbers with a decimal component, like `0.0`. Can also use ints (numbers without a decimal component, like `0`).
 
 ## The `!Active` Component
 `!Active` isn't actually a component of a GameObject, it just specifies whether the GameObject itself should be active or inactive. `true` will make the GameObject active, and `false` will make the GameObject inactive.
@@ -96,7 +99,7 @@ For fields with primitive types like Boolean and Float, you make the field's val
 ## The Shader Type
 The shader type is special. You can specify the name of any shader in *Bits & Bops*, and it will be applied to whatever renderable component. Useful values include:
  - `"Sprites/Default"` — The default shader used by sprites.
- - `"GUI/Text Shader"` — Renders without color, only alpha. Useful for cheap silhouettes.
+ - `"GUI/Text Shader"` — Renders without color, only alpha. Useful for quick silhouettes.
 
 ``` js
 { // file : resources/scenes/RockPaperShowdownJungle.json
