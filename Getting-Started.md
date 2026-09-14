@@ -6,7 +6,7 @@ If installed correctly, you should now see a mixtape event category for "Bop Cus
 
 <!-- <img width="299" height="345" alt="bits and bops mixtape editor's menu featuring options added by the plugin" src="https://github.com/user-attachments/assets/a5122dcf-2943-4fc6-b639-424a3fd61015" /> -->
 
-<img width="1007" height="437" alt="bits and bops mixtape editor's category menu featuring bop custom textures icon" src="https://github.com/user-attachments/assets/3e33a919-dbf1-47cb-b4e6-339d54982307" />
+<img alt="bits and bops mixtape editor's category menu featuring bop custom textures icon" src="https://github.com/user-attachments/assets/3e33a919-dbf1-47cb-b4e6-339d54982307" />
 
 > [!NOTE]
 > If the new button isn't appearing, its possible the plugin was installed correctly, and is just experiencing compatibility issues with the version of *Bits & Bops* you're using. Try pressing **F3** or **F4** while in the editor, which should make a "open file/folder" dialogue box appear. If this box appears, the plugin was installed correctly, it just isn't accessibly visibly in the editor.
@@ -91,7 +91,7 @@ From here, follow [[Adding Scene Mods]] to add scene mods.
 
 ## Importing Custom Assets into Mixtape
 To add custom assets into a custom mixtape, select the "Bop Custom Textures" category in the mixtape editor, then select the "Editor Properties" event. This should bring up various buttons, including "Copy from folder". 
-<img width="1007" height="437" alt="in mixtape editor, bop custom textures / editor properties / copy from folder" src="https://github.com/user-attachments/assets/f45da041-53d6-4136-8db8-148d08d5ea48" />
+<img alt="in mixtape editor, bop custom textures / editor properties / copy from folder" src="https://github.com/user-attachments/assets/f45da041-53d6-4136-8db8-148d08d5ea48" />
 
 Press "Copy from folder", then select your `root` folder within the folder select screen that appears. If formatted correctly, your custom assets should start appearing in game. To reload custom assets without reselecting the same folder, press "Reload".
 
