@@ -1,4 +1,4 @@
-Most of Bits & Bops's sprites are illustrated for 1080p viewing, and Bits & Bops has a lot of sprites. As such, you will probably soon notice the file size of your .bop file ballooning due to all these custom textures. Here I have a couple of suggestions for reducing file size:
+Most of *Bits & Bops*'s sprites are illustrated for 1080p viewing, and *Bits & Bops* has a lot of sprites. As such, you will probably soon notice the file size of your .bop file ballooning due to all these custom textures. Here I have a couple of suggestions for reducing file size:
  - For atlas textures, you can simply downscale them. Unfortunately this isn't an option for separate textures because they handle altered texture dimensions [[in a different way|Making Textures Larger than the Base Texture]].
  - If a texture contains little to no transparency (like textures for backgrounds or very rectangular sprites) you can convert the image to a highly compressed JPEG.
  - Optimize the PNG texture. While there are many utilities for this, I often go to https://compresspng.com/.
