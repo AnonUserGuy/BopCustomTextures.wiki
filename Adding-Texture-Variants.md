@@ -1,4 +1,4 @@
-With custom textures you can already customize things a lot, but what if you wanted to go a step further? What if you wanted to have multiple sets of custom textures for a game, and swap between them as the mixtape plays? That's what texture variants are for! Texture variants are named sets of textures that can be applied to games as they are playing, done using events available under the new "Bop Custom Textures" category. 
+Texture variants are named sets of textures that can be applied to games as they are playing, done using events available under the new "Bop Custom Textures" category. 
 
 ## Folder Structure
 In order to specify that a group of textures are part of a texture variant, you'll have to put them in a folder with a special syntax. There are two options in this regard: sibling folders and subfolders.
@@ -17,7 +17,8 @@ root/
 ### Subfolders
 A subfolder refers to a folder within the game-specific folder. To denote that a subfolder is one for texture variants, put an underscore at the beginning of its name. This variant subfolder can exist anywhere within the game-specific folder, even within a subfolder that exists purely for organizational purposes.
 
-The underscore is **not** part of the variant name internally. a variant folder named `_variant`'s name will be `variant`.
+> [!NOTE]
+> The underscore is **not** part of the variant name internally. a variant folder named `_variant`'s name will be `variant`.
 ```
 root/
 └── resources/
@@ -39,10 +40,12 @@ To apply a texture variant, use any of the following events under the "Bop Custo
 
 ### Set Texture Variant
 Will set the game's variant to whatever is specified, replacing whatever was being used before. Useful if a texture variant includes every texture you want to use.
+
 ### Add Texture Variant
 Will add onto the list of variants a game uses. The last added variant takes precedent. If said variant doesn't have a texture, it'll use one from an older variant, iterating backwards. Useful if a variant only contains a handful of textures that only replace one object or something similar.
 
 Adding when a variant is already in the variant list will move said variant to the end.
+
 ### Remove Texture Variant
 Will remove from the list of variants a game uses. Useful for reversing the "Add Texture Variant" event.
 
@@ -62,4 +65,5 @@ Specifies the name of the variant to use. Can also use multiple variants separat
 ## The Default Variant
 Internally, everything not in a named variant folder is still considered a variant, it just has an empty name ("") and is applied by default. To return to it without explicitly removing every added variant, use "Set Texture Variant" with the `variant` property left empty. 
 
-The default variant can be removed with the "Remove Texture Variant" event to have an empty list of variants -- thus only vanilla textures -- but its more efficient to just use the "Toggle Custom Textures" event instead.
+> [!NOTE]
+> The default variant can be removed with the "Remove Texture Variant" event to have an empty list of variants -- thus only vanilla textures -- but its more efficient to just use the "Toggle Custom Textures" event instead.
