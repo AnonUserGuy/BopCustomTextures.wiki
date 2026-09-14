@@ -65,7 +65,8 @@ if a key begins with `!`, that specifies that instead of a GameObject, you're ac
 ### `~` — Deferred Selector
 If a key begins with `~`, that specifies that the given GameObject may not exist at the given position in the GameObject hierarchy immediately. This prevents the plugin from logging a "GameObject missing" warning message and, more important for [[Applying Scene Mods with Events]], performs the search for the GameObject at invocation rather than mixtape start.
 
-AFAIK, the only GameObjects that require this are the nails in *Hammer Time* and the marchers in *Globe Trotters*.
+> [!NOTE]
+> AFAIK, the only GameObjects that require deferred selection are the nails in *Hammer Time* and the marchers in *Globe Trotters*.
 
 ### `.` — Current Selector
 When `.` is inserted as a search string, it will select whatever the current GameObject is. When included in a path, it doesn't do much of anything. For example, `Guys/Guy/.` is the same as `Guys/Guy`.
@@ -82,7 +83,10 @@ Depending on how you want to annotate certain selections, it might be useful.
 ```
 
 ### `..` — Parent Selector
-When `..` is inserted as a search string, it will match the parent of the current GameObject. Note that it is hardcoded to prevent selecting anything above the current game.
+When `..` is inserted as a search string, it will match the parent of the current GameObject.
+
+> [!NOTE]
+> The parent selector is hardcoded to prevent selecting anything above the current game.
 
 ### `?` — Single Character Wildcard
 The wildcard character `?` will match 1 of any character in the given position. Referring back the scene from before:
