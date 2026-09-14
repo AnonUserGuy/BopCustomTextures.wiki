@@ -9,7 +9,7 @@ root/
         └── Bbot.json
 ```
 
-Then, in your scene mod file, you will need to follow the proper scene mod syntax to select then modify gameObjects. Scene mods follow the given basic structure:
+Then, in your scene mod file, you will need to follow the proper scene mod syntax to select then modify gameObjects. A scene mod file might look as follows:
 ```js
 {
   "parent_object/child_object": {
@@ -32,6 +32,8 @@ Then, in your scene mod file, you will need to follow the proper scene mod synta
   }
 }
 ```
+> [!TIP]
+> [`example/`](https://github.com/AnonUserGuy/BopCustomTextures/tree/master/example) contains various example scene mod files for achieving basic effects.
 
 ## Including Comments in a Scene Mod File
 While the JSON specification doesn't define any way to add comments to a JSON file, the JSON parser used by *Bits & Bops* still supports them if included in JS syntax. as such, feel free to include `/* inline comments */` and `// postfix comments.` 
