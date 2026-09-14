@@ -74,4 +74,5 @@ Then, in the mixtape editor, use the "Apply Scene Mod" event in the new "Bop Cus
 
 To apply the initial scene mod again, leave `key` as blank.
 
-There's no way to reverse scene mods, their changes are permanent. If you need to reverse a scene mod, you will have to make some sort of additional event explicitly for reversing the scene mod.
+> [!WARNING]
+> There's no way to reverse scene mods, their changes are permanent. If you need to reverse a scene mod, you will have to make another scene mod that's explicitly for reversing the first one.
