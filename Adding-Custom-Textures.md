@@ -1,4 +1,4 @@
-Following the [[Getting Started]] guide, you should have a similar folder structure as follows:
+Following the [[Getting Started|Getting Started#Folder Structure]] guide, you should have a similar folder structure as follows:
 ```
 root/
 └── resources/
