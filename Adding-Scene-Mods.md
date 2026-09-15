@@ -38,4 +38,4 @@ Then, in your scene mod file, you will need to follow the proper scene mod synta
 ## Including Comments in a Scene Mod File
 While the JSON specification doesn't define any way to add comments to a JSON file, the JSON parser used by *Bits & Bops* still supports them if included in JS syntax. as such, feel free to include `/* inline comments */` and `// postfix comments.` 
 
-If your text editor flags the comments as errors and its bothering you, you can also give scene mod files the ".jsonc" extension, indicating it is a JSON file with comments. Both .json and .jsonc files are read by *Bop Custom Textures*.
+If your text editor flags the comments as errors and its bothering you, you can also give scene mod files the ".jsonc" extension, indicating it is a JSON file with comments. Both .json and .jsonc files are read the plugin.
