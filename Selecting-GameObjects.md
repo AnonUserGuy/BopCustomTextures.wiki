@@ -50,13 +50,13 @@ You can include as many nested GameObjects as you need for this. You can also us
 
 ## Special Characters
 There are a handful of characters that denote a special operations rather than just being characters within the name of a GameObject. Those characters are as follows:
- - `!` — Component Selector
- - `~` — Deferred Selector
- - `.` — Current Selector
- - `..` — Parent Selector
- - `?` — Single Character Wildcard
- - `*` — Multi-Character Wildcard
- - `**` — Recursive Wildcard
+ - [`!` — Component Selector](#--component-selector)
+ - [`~` — Deferred Selector](#--deferred-selector)
+ - [`.` — Current Selector](#--current-selector)
+ - [`..` — Parent Selector](#--parent-selector)
+ - [`?` — Single Character Wildcard](#--single-character-wildcard)
+ - [`*` — Multi-Character Wildcard](#--multi-character-wildcard)
+ - [`**` — Recursive Wildcard](#--recursive-wildcard)
 
 
 ### `!` — Component Selector
