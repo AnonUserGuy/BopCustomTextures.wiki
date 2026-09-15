@@ -1,6 +1,6 @@
 A more fledgling feature of this plugin is the ability to modify the scenes of rhythm games, a feature dubbed "scene mods". Scene mods can be used to move game objects around, change the tint color of sprite renderers, etc. Scene mods are described using JSON.
 
-To start, you will need your JSON file in the proper location as described by [[Getting Started]].
+To start, you will need your JSON file in the proper location as described by [[Getting Started|Getting Started#Folder Structure]].
 ```
 root/
 └── resources/
