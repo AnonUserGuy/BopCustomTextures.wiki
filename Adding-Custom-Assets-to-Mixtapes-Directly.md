@@ -42,7 +42,18 @@ mixtape.bop
 Then include `version` and `release` properties in the file as such.
 ```js
 {
-  "version": "x.x.x", // lowest version of BopCustomTextures needed to play this mixtape
-  "release": 0 // lowest release number of BopCustomTextures needed to play this mixtape
+  // Version - Lowest version of BopCustomTextures needed to play this mixtape. 
+  // Only used to indicate to the user what version is needed, doesn't do anything programmatically. 
+  "version": "0.2.1", // Current value in latest release
+  
+  // Release - Lowest release number of BopCustomTextures needed to play this mixtape. 
+  // What is actually used internally.
+  "release": 3 // Current value in latest release
 }
 ```
+
+| Version   | Release | Changelog |
+| --------- | ------- | --------- |
+| `"0.1.1"` | `1`     | [v0.1.1](https://github.com/AnonUserGuy/BopCustomTextures/releases#release-v0.1.1) |
+| `"0.2"`   | `2`     | [v0.2](https://github.com/AnonUserGuy/BopCustomTextures/releases#release-v0.2) |
+| `"0.2.1"` | `3`     | [v0.2.1](https://github.com/AnonUserGuy/BopCustomTextures/releases#release-v0.2.1) |
