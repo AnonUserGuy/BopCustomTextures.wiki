@@ -2,6 +2,7 @@
 The following games have been tested with no known incompatibilities with the mod:
  - Sweet Tooth
  - Rock, Paper, Showdown! 
+   - Uses the [["Square" Sprite]].
  - Rock, Paper, Showdown! (Jungle)
    - However, requires some [[major workarounds|Rock, Paper, Showdown! (Jungle)]].
  - Pantry Parade
@@ -9,7 +10,9 @@ The following games have been tested with no known incompatibilities with the mo
  - Flow Worms
  - Pop-Up Kitchen
  - Hammer Time!
+   - Uses the [["Square" Sprite]].
  - Hammer Time! (Ocean)
+   - Uses the [["Square" Sprite]].
    - There's a minor culling issue when changing `wood_left` and `wood_right`. However, it can be circumvented by making the textures at least 600px wide.
  - Firework Festival
  - Molecano
