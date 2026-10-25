@@ -11,6 +11,7 @@
     <li>[[Making Textures Larger than the Base Texture]]</li>
     <li>[[Adding Texture Variants]]</li>
     <li>[[Optimizing for Size]]</li>
+    <li>[["Square" Sprite]]</li>
   </ol>
 </li>
 <li>[[Adding Scene Mods]]
